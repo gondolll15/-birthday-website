@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#dc7193">
+  <title>Happy Birthday</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Patrick+Hand&display=swap" rel="stylesheet">
+ <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- PEMBUKA -->
+  <section class="opening section" id="opening">
+    <div class="opening-decor decor-one reveal-left">✳</div>
+    <div class="opening-decor decor-two reveal-right">♡</div>
+    <div class="opening-decor decor-three reveal-zoom">✦</div>
+
+    <div class="opening-content">
+      <p class="small-label reveal"></p>
+      <h1 class="reveal">I have something<br><i>for you</i></h1>
+
+      <button class="envelope-button reveal-zoom" id="openButton" aria-label="Buka amplop">
+        <svg class="envelope-svg" viewBox="0 0 300 210" role="img" aria-label="Amplop hijau dengan segel hati">
+          <defs>
+            <linearGradient id="envGreen" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#78904b"/>
+              <stop offset="1" stop-color="#405b2c"/>
+            </linearGradient>
+            <linearGradient id="envFlap" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#8ca65b"/>
+              <stop offset="1" stop-color="#58743a"/>
+            </linearGradient>
+          </defs>
+          <rect x="24" y="42" width="252" height="145" rx="7" fill="#354d28" opacity=".22"/>
+          <path d="M25 49 L150 132 L275 49 L275 181 Q275 188 267 188 L33 188 Q25 188 25 181Z" fill="url(#envGreen)"/>
+          <path d="M25 49 L150 133 L275 49 L150 12Z" fill="url(#envFlap)"/>
+          <path d="M25 49 L150 132 L25 188Z" fill="#678542"/>
+          <path d="M275 49 L150 132 L275 188Z" fill="#4e6b32"/>
+          <path d="M25 188 L150 104 L275 188Z" fill="#58763a"/>
+          <path d="M25 49 L150 132 L275 49" fill="none" stroke="#a8bd78" stroke-width="1.4" opacity=".6"/>
+          <circle cx="150" cy="119" r="18" fill="#e77c9c"/>
+          <path d="M150 128 C145 123 139 119 139 113 C139 106 148 104 150 111 C153 104 162 106 162 113 C162 119 155 124 150 128Z" fill="#fff2e9"/>
+          <circle cx="150" cy="119" r="23" fill="none" stroke="#f5b0c1" stroke-width="1.5" opacity=".8"/>
+        </svg>
+      </button>
+
+      <div class="envelope-instruction reveal">
+
+  <svg class="envelope-arrow" viewBox="0 0 65 55">
+    <path
+      d="M48 48 C25 48 12 34 12 12"
+      fill="none"
+      stroke="#fff1e8"
+      stroke-width="2.5"
+      stroke-linecap="round"
+    />
+    <path
+      d="M5 20 L12 11 L20 19"
+      fill="none"
+      stroke="#fff1e8"
+      stroke-width="2.5"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+  </svg>
+
+  <p class="envelope-caption">
+    tap the envelope<br>
+    to open
+  </p>
+
+</div>
+  </section>
+
+  <!-- ULANG TAHUN -->
+  <section class="birthday section" id="birthday">
+    <div class="drip-top">
+      <svg viewBox="0 0 1440 110" preserveAspectRatio="none">
+        <path d="M0 0H1440V34
+        C1410 34 1415 77 1390 77
+        C1365 77 1375 35 1345 35
+        H1260 C1230 35 1245 92 1210 92
+        C1175 92 1190 35 1160 35
+        H1060 C1035 35 1045 70 1020 70
+        C995 70 1005 35 975 35
+        H870 C845 35 855 98 825 98
+        C795 98 810 35 780 35
+        H680 C650 35 660 75 630 75
+        C600 75 615 35 585 35
+        H475 C450 35 465 90 435 90
+        C405 90 420 35 390 35
+        H275 C250 35 265 68 235 68
+        C205 68 220 35 190 35
+        H90 C65 35 80 83 50 83
+        C20 83 30 35 0 35Z" fill="#dc7193"/>
+      </svg>
+    </div>
+
+   <div class="birthday-inner">
+
+  <!-- FOTO DAN JUDUL BERSEBELAHAN -->
+  <div class="birthday-hero">
+
+    <div class="birthday-photo reveal-zoom">
+      <img
+        src="hbd.png"
+        alt="Foto ulang tahun"
+      >
+    </div>
+
+    <div class="birthday-heading">
+      <p class="birthday-kicker reveal"></p>
+
+      <h2 class="reveal">
+        HAPPY<br>
+        BIRTHDAY
+      </h2>
+    </div>
+
+  </div>
+
+  <!-- UCAPAN -->
+  <div class="birthday-letter reveal" id="birthdayLetter">
+
+    <p data-word-reveal>Dear you</p>
+
+    <p data-word-reveal>
+      haii my fav stranger hari ini hari spesial kamu, semoga hal hal baik selalu serta dalam kehidupanmu ya, semoga apa yg kamu inginkan tercapai, semoga rezeki mu dilancarkan, walaupun kita udah gabisa sama" lagi seenggaknya aku pernah jadi bagian salah satu hidup kamu, dan aku pernah sebahagia itu waktu bareng samamu aku always doain yg terbaik buat mu, siapa pun yang bakal jadi wanita favoritmu kedepannya semoga dia bisa buat kamu bahagia dan bisa mengubah diri mu yg lebih baik, kurangi kopi sama rokoknya jaga kesehatan, bakal aku usahain buat tutup bab tentang kita.
+    </p>
+
+    <p data-word-reveal>
+    </p>
+
+    <p class="letter-sign" id="letterSign">
+      — from someone ♡
+    </p>
+
+  </div>
+
+  <a class="scroll-hint reveal" href="#notes">
+    scroll down for more 
+  </a>
+
+</div>
+  </section>
+
+  <!-- LITTLE NOTES -->
+  <section class="notes section" id="notes">
+    <div class="notes-drip">
+      <svg viewBox="0 0 1440 100" preserveAspectRatio="none">
+        <path d="M0 0H1440V30
+        C1410 30 1420 75 1390 75
+        C1360 75 1370 30 1340 30
+        H1210 C1180 30 1195 90 1160 90
+        C1125 90 1140 30 1110 30
+        H990 C965 30 980 70 950 70
+        C920 70 935 30 905 30
+        H780 C750 30 765 86 735 86
+        C705 86 720 30 690 30
+        H565 C535 30 550 72 520 72
+        C490 72 505 30 475 30
+        H350 C320 30 335 88 305 88
+        C275 88 290 30 260 30
+        H130 C100 30 115 70 85 70
+        C55 70 70 30 40 30H0Z" fill="#607b3d"/>
+      </svg>
+    </div>
+
+    <div class="notes-inner">
+      <p class="notes-kicker reveal"></p>
+      <h2 class="reveal">Little notes, just for you<br><i></i></h2>
+      <p class="notes-description reveal">
+        give it a little shake, or tap them one by
+        one.
+      </p>
+
+      <div class="bottle-area reveal-zoom">
+        <div class="bottle-glow"></div>
+
+        <div class="bottle" id="bottle">
+          <div class="bottle-cap"></div>
+          <div class="bottle-neck"></div>
+          <div class="bottle-body">
+            <div class="bottle-shine"></div>
+            <div class="paper paper-one">♡</div>
+            <div class="paper paper-two">✿</div>
+            <div class="paper paper-three">♡</div>
+            <div class="paper paper-four">✿</div>
+            <div class="paper paper-five">♡</div>
+            <div class="paper paper-six">♡</div>
+            <div class="paper paper-seven">✿</div>
+            <div class="paper paper-eight">♡</div>
+          </div>
+        </div>
+      </div>
+
+      <button class="shake-button reveal" id="shakeButton">
+        <span></span> Shake it! <span></span>
+      </button>
+      <p class="shake-caption reveal"></p>
+    </div>
+  </section>
+
+  <!-- POPUP PESAN -->
+  <div class="note-overlay" id="noteOverlay" aria-hidden="true">
+    <div class="note-modal" role="dialog" aria-modal="true" aria-labelledby="noteTitle">
+      <button class="close-note" id="closeNote" aria-label="Tutup">×</button>
+      <div class="note-stamp">♡</div>
+      <p class="modal-kicker">a note for you</p>
+      <h3 id="noteTitle">A little reminder</h3>
+      <p id="noteMessage">You are doing better than you think.</p>
+      <button class="another-note" id="anotherNote">pick another note</button>
+    </div>
+  </div>
+
+  <!-- COFFEE CORNER -->
+  <section class="coffee section" id="coffee">
+    <p class="coffee-kicker reveal">take a little break</p>
+    <h2 class="reveal">A cup of happiness<br><i></i></h2>
+
+    <div class="coffee-illustration reveal-zoom">
+      <div class="steam steam-one"></div>
+      <div class="steam steam-two"></div>
+      <div class="steam steam-three"></div>
+      <div class="coffee-cup">
+        <div class="coffee-liquid"></div>
+        <div class="coffee-handle"></div>
+      </div>
+      <div class="coffee-saucer"></div>
+    </div>
+
+    <p class="coffee-message reveal">
+      Here's to another year of little adventures<br>
+      new memories and beautiful moments
+    </p>
+    <a class="back-to-top reveal" href="#opening">back to the beginning</a>
+  </section>
+
+  <!-- MUSIC PLAYER -->
+  <div class="music-player">
+    <div class="music-disc">
+      <span>♪</span>
+    </div>
+    <div class="music-details">
+      <strong>Hannah Montana</strong>
+      <small>rex orange county</small>
+    </div>
+    <button id="playButton" aria-label="Putar musik">▶</button>
+    <audio id="birthdayMusic" src="hbd.mp3" preload="none"></audio>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
